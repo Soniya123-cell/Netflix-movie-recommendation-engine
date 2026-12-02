@@ -4,6 +4,18 @@ A collaborative filtering movie recommendation system built in Python using Sing
 
 I worked on this project to understand how matrix factorization uncovers latent user-item preferences from sparse rating histories, predicts estimated movie ratings, and ranks top movies by predicted score for a sample user.
 
+## Dataset & Release Assets
+
+Because the ratings archive is too large for standard repository file uploads, both dataset files are attached to the **v1.0.0** GitHub Release:
+
+- **Release Page:** [v1.0.0 Release] (https://github.com/Soniya123-cell/Netflix-movie-recommendation-engine/releases/tag/v1.0.0) (or open the **Releases** section on the repository page)
+- **Files in Release Assets:** `combinedNetflixData.1.zip` (`154 MB`) and `movies.1.csv` (`1.33 MB`)
+
+## Using the Datasets in Google Colab
+1. Download `combinedNetflixData.1.zip` and `movies.1.csv` from the **v1.0.0** release assets.
+2. Extract `combinedNetflixData.1.zip` so you have the `.txt` ratings file (`combinedNetflixData (1).txt`).
+3. Upload the files to Colab or Google Drive, and update the file paths in the data-loading cells if your path differs from `/content/drive/MyDrive/...`.
+
 ## What This Project Does
 
 # Netflix Movie Recommendation Engine (SVD)
@@ -37,4 +49,4 @@ A collaborative filtering movie rating prediction and recommendation notebook in
 
 1. Open the `.ipynb` notebook in **Google Colab** (or Jupyter).
 2. Install `scikit-surprise` if it is not already pre-installed in your runtime (!pip install scikit-surprise), along with pandas and numpy.
-3. Provide the rating and movie title files in the data-loading step and run the cells sequentially from top to bottom.
+3. Provide the rating and movie title files in the data-loading step and run the cells sequentially from top to bottom. Make sure to change the paths of files on your computer as the file paths may vary in pd.read_csv('').
